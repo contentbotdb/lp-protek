@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF7F2;
+  --foreground: #1A2E1A;
+  --coral: #E8603C;
+  --coral-dark: #D14E2B;
+  --coral-light: #F09A7D;
+  --cream: #FAF7F2;
+  --cream-dark: #F0EBE1;
+  --olive: #2D3B2D;
+  --olive-light: #4A5D4A;
+  --sage: #8B9D7A;
+  --dark-green: #1A2E1A;
+  --warm-white: #FEFCF9;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-coral: var(--coral);
+  --color-coral-dark: var(--coral-dark);
+  --color-coral-light: var(--coral-light);
+  --color-cream: var(--cream);
+  --color-cream-dark: var(--cream-dark);
+  --color-olive: var(--olive);
+  --color-olive-light: var(--olive-light);
+  --color-sage: var(--sage);
+  --color-dark-green: var(--dark-green);
+  --color-warm-white: var(--warm-white);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* FAQ Accordion Animation */
+.faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+}
+
+.faq-content.open {
+  max-height: 500px;
+  transition: max-height 0.5s ease-in;
+}
